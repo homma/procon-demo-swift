@@ -1,0 +1,9 @@
+# mac
+.DS_Store
+
+# Swift Build
+.build/
+Package.resolved
+
+# GamepadMotionHelpers
+GamepadMotionHelpers/
